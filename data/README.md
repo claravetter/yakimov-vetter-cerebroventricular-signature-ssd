@@ -13,8 +13,7 @@ The participant identifiers are `subject_id` for CDP and `subject_id_mimicss` fo
 
 The cohort tables contain 365 CDP and 131 MIMICSS records before selection. The analysis retains 222 discovery participants (128 HC, 61 SZ, 33 SZA) and 42 SZ validation participants. Before categorical encoding, the five domains contain 347 cerebral, 8 cerebroventricular, 13 global polygenic, 17 partitioned polygenic and 16 clinical features. The ten ancestry components are covariates for genetic-score correction.
 
-Feature selection, clinical harmonization and eligibility rules are implemented in [01_prepare_data.R](../analysis/01_prepare_data.R). The method description in [docs/analysis_methods.md](../docs/analysis_methods.md) specifies the MRI/TIV transformations and filtering rules.
-
+Feature selection, clinical harmonization and eligibility rules are implemented in [01_prepare_data.R](../analysis/01_prepare_data.R).
 ## Prepared domain tables
 
 With `--input-mode=prepared`, provide fourteen CSV files: one for each of `mri`, `plexus`, `clinical`, `prs_global`, `prs_celltype`, `prs_pcs` and `aux`, using these suffixes:

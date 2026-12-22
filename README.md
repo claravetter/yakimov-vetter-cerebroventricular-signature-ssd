@@ -69,8 +69,6 @@ Each run writes preprocessing summaries, the tuning instance and selected sparsi
 
 The frequency-filtered score model uses training weights masked at selection frequency `>= 0.50`. Bootstrap-mean summaries are separate from these score coefficients. Paginated bootstrap plots are in `summary/bootstrap_mean_plots/`; the compact model weight plots can have dense labels.
 
-[Analysis methods](docs/analysis_methods.md) describes preprocessing, model selection and inference, including the cohort-specific MRI/TIV transformation and the later-component deflation limitation of the pinned tuner.
-
 Participant data, fitted models and generated run directories are excluded from version control. Keep these files in an authorized storage location.
 
 ## Tests and synthetic example
