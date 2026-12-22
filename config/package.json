@@ -1,0 +1,10 @@
+{
+  "package": "mlr3mbspls",
+  "version": "0.2.7",
+  "commit": "7ee7086b74f36e384443c2f88f9b2d741fdf6e42",
+  "repository": "https://github.com/claravetter/mlr3mbspls",
+  "source_archive": {
+    "path": "vendor/mlr3mbspls_0.2.7_7ee7086.tar.gz",
+    "sha256": "0169836c9a584f063865265d26ef9762c8635a00b24ee86100806710523fe13e"
+  }
+}

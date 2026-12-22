@@ -1,0 +1,15 @@
+.local/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+data/*
+!data/README.md
+results/*
+!results/README.md
+*.o
+*.so
+*.dll
+*.dylib
+*.Rcheck/
+__pycache__/
