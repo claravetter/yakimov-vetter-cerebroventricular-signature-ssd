@@ -1,4 +1,4 @@
-# Dissecting the cerebroventricular axis in schizophrenia spectrum disorders reveals a multimodal signature of genetic risk, brain morphology, and clinical phenotype
+# Multivariate cerebroventricular signature links genetic risk, cerebral morphology, and clinical phenotype in schizophrenia spectrum disorders
 
 Analysis code accompanying:
 
