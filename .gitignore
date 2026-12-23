@@ -3,10 +3,8 @@
 .RData
 .Ruserdata
 .DS_Store
-data/*
-!data/README.md
-results/*
-!results/README.md
+data/
+results/
 *.o
 *.so
 *.dll

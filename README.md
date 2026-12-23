@@ -24,7 +24,7 @@ Setup installs dependencies into `.local/library` and builds the bundled `mlr3mb
 
 ## Run the analysis
 
-Provide the input files described in [data/README.md](data/README.md). In RStudio, open [run_analysis.R](run_analysis.R), edit the settings at the top, and run the script from the repository directory. Its analysis sections source the numbered scripts below into the same R session, so the data, tasks and fitted models remain available for inspection.
+Participant data are not distributed with the code; point `--data-dir` to an authorized directory containing the two cohort tables (file name patterns are in [01_prepare_data.R](analysis/01_prepare_data.R)). In RStudio, open [run_analysis.R](run_analysis.R), edit the settings at the top, and run the script from the repository directory. Its analysis sections source the numbered scripts below into the same R session, so the data, tasks and fitted models remain available for inspection.
 
 The analysis follows this reading order:
 
@@ -65,19 +65,10 @@ The full settings are in [config/analysis.R](config/analysis.R): final-model see
 
 `mlr3mbspls` performs the multiblock modelling: its graph, `TunerSeqMBsPLS`, learner fitting and prediction methods, and nested cross-validation functions are called directly in the analysis scripts. The surrounding R code prepares the study data and exports tables and figures; it does not implement a separate multiblock solver.
 
-Each run writes preprocessing summaries, the tuning instance and selected sparsity matrix, outer-fold indices, fitted models, feature weights, bootstrap intervals and frequencies, participant scores, external statistics, and figures. Run configuration, source files, input hashes, package versions and completion status accompany the results. See [results/README.md](results/README.md) for the output layout.
+Each run writes preprocessing summaries, the tuning instance and selected sparsity matrix, outer-fold indices, fitted models, feature weights, bootstrap intervals and frequencies, participant scores, external statistics, and figures. Run configuration, source files, input hashes, package versions and completion status accompany the results.
 
 The frequency-filtered score model uses training weights masked at selection frequency `>= 0.50`. Bootstrap-mean summaries are separate from these score coefficients. Paginated bootstrap plots are in `summary/bootstrap_mean_plots/`; the compact model weight plots can have dense labels.
 
 Participant data, fitted models and generated run directories are excluded from version control. Keep these files in an authorized storage location.
-
-## Tests and synthetic example
-
-```sh
-Rscript --vanilla tests/run_tests.R
-Rscript --vanilla scripts/run_demo.R
-```
-
-The tests use synthetic data. The example runs final-model fitting, nested cross-validation and output generation without participant data. Reduced-budget results are for software testing.
 
 The bundled `mlr3mbspls` package retains its upstream LGPL-3 license and authorship; see [vendor/LICENSE-mlr3mbspls](vendor/LICENSE-mlr3mbspls).

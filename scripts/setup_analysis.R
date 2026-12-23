@@ -1,4 +1,4 @@
-# Session setup shared by the main analysis and synthetic example.
+# Session setup for the analysis.
 .libPaths(c(file.path(root, ".local", "library"), .libPaths()))
 source(file.path(root, "R", "runtime.R"), local = TRUE)
 options(warn = 1)
@@ -94,8 +94,7 @@ tryCatch({
     list.files(file.path(root, "analysis"), pattern = "[.]R$", full.names = TRUE),
     list.files(file.path(root, "R"), pattern = "[.]R$", full.names = TRUE),
     list.files(file.path(root, "scripts"), pattern = "[.]R$", full.names = TRUE),
-    list.files(file.path(root, "config"), full.names = TRUE),
-    list.files(file.path(root, "tests"), pattern = "[.]R$", full.names = TRUE))
+    list.files(file.path(root, "config"), full.names = TRUE))
   for (f in source_files) {
     relative = substring(f, nchar(root) + 2L)
     target = file.path(snapshot, relative)
