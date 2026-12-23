@@ -20,7 +20,7 @@ Use R 4.5.1 with a working C++17 and Fortran toolchain. Package versions are spe
 Rscript --vanilla scripts/bootstrap.R --install-dependencies
 ```
 
-Setup installs dependencies into `.local/library` and builds the bundled `mlr3mbspls` source. This repository uses version **0.2.7**, commit `7ee7086b74f36e384443c2f88f9b2d741fdf6e42`. The upstream project is [claravetter/mlr3mbspls](https://github.com/claravetter/mlr3mbspls). Model-fitting commands check dependency versions and do not install packages.
+Setup installs dependencies into `.local/library` and builds `mlr3mbspls` from its GitHub source at the pinned commit (internet access required). This repository uses version **0.2.7**, commit `7ee7086b74f36e384443c2f88f9b2d741fdf6e42`. The upstream project is [claravetter/mlr3mbspls](https://github.com/claravetter/mlr3mbspls). Model-fitting commands check dependency versions and do not install packages.
 
 ## Run the analysis
 
@@ -71,4 +71,6 @@ The frequency-filtered score model uses training weights masked at selection fre
 
 Participant data, fitted models and generated run directories are excluded from version control. Keep these files in an authorized storage location.
 
-The bundled `mlr3mbspls` package retains its upstream LGPL-3 license and authorship; see [vendor/LICENSE-mlr3mbspls](vendor/LICENSE-mlr3mbspls).
+## License
+
+The `mlr3mbspls` package is installed from its upstream repository and is distributed under the GNU Lesser General Public License v3.0 (LGPL-3.0) by its authors; see the license in [claravetter/mlr3mbspls](https://github.com/claravetter/mlr3mbspls).

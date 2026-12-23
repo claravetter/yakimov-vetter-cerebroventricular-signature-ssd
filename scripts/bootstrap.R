@@ -60,15 +60,14 @@ if (nrow(need)) {
   }
 }
 manifest = jsonlite::read_json(file.path(root, "config", "package.json"))
-archive = file.path(root, manifest$source_archive$path)
-actual = digest::digest(archive, algo = "sha256", file = TRUE)
-if (!identical(actual, manifest$source_archive$sha256)) stop("Vendored source hash mismatch.")
+archive = file.path(tempdir(), paste0("mlr3mbspls_", manifest$commit, ".tar.gz"))
+url = sprintf("%s/archive/%s.tar.gz", manifest$repository, manifest$commit)
+utils::download.file(url, archive, mode = "wb", quiet = TRUE)
 status = system2(file.path(R.home("bin"), "R"), c("CMD", "INSTALL", "--preclean", "--clean",
   paste0("--library=", shQuote(lib)), shQuote(archive)))
 if (status != 0L) stop("Pinned native package build failed.")
-record = list(package = "mlr3mbspls", version = "0.2.7",
-  commit = manifest$commit, archive_sha256 = actual,
-  repository = "https://github.com/claravetter/mlr3mbspls",
+record = list(package = "mlr3mbspls", version = manifest$version,
+  commit = manifest$commit, repository = manifest$repository,
   built_utc = format(Sys.time(), tz = "UTC", usetz = TRUE), R = R.version.string)
 jsonlite::write_json(record, file.path(root, ".local", "installation.json"), pretty = TRUE, auto_unbox = TRUE)
-cat("Pinned mlr3mbspls 0.2.7 built from source in .local/library.\n")
+cat("Pinned mlr3mbspls 0.2.7 built from GitHub source in .local/library.\n")

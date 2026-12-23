@@ -54,7 +54,7 @@
 "mlbench","2.1-8","CRAN",""
 "mlr3","1.6.0","CRAN",""
 "mlr3cluster","0.3.0","CRAN",""
-"mlr3mbspls","0.2.7","vendored_git_commit",""
+"mlr3mbspls","0.2.7","GitHub","7ee7086b74f36e384443c2f88f9b2d741fdf6e42"
 "mlr3measures","1.3.0","CRAN",""
 "mlr3misc","0.21.0","CRAN",""
 "mlr3pipelines","0.11.0","CRAN",""
