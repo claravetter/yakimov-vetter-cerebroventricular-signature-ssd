@@ -6,11 +6,11 @@ Yakimov*, V., Vetter*, C., et al. (2026). Multivariate cerebroventricular signat
 
 *Shared first authorship
 
-TO BE ADDED: PREPRINT DOI
+Preprint: https://www.medrxiv.org/content/10.64898/2026.12.23.26371251v1
 
 Analysis code for **“Multivariate cerebroventricular signature links genetic risk, cerebral morphology, and clinical phenotype in schizophrenia spectrum disorders.”** The workflow prepares CDP discovery and MIMICSS validation data, fits multiblock sparse partial least squares models, estimates feature stability, evaluates external associations, and runs nested cross-validation.
 
-The analysis uses five domains: cerebral morphology, cerebroventricular morphology, global polygenic scores, partitioned polygenic scores, and clinical phenotype. MRI segmentation, polygenic score calculation, SEM, brain-age, plasma-biomarker and TRS analyses are outside this repository.
+The analysis uses five domains: cerebral morphology, cerebroventricular morphology, global polygenic scores, partitioned polygenic scores, and clinical phenotype. Data preparation and post hoc analyses (SEM, brain age, treatment resistance, illness duration, plasma proteins) are described in [README_posthoc.md](README_posthoc.md). MRI segmentation and polygenic score calculation are outside this repository.
 
 ## Installation
 
